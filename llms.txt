@@ -24,6 +24,7 @@ Updated: 2026-12-21
 - [NBME Scores Stuck? An Evidence-Based USMLE Study Method for International Medical Graduates](https://wenchangyue.github.io/usmle-reasoning-lab/ep/img-usmle-study-method/)
 - [Porphyria Cutanea Tarda: UROD, Porphyrins & Photosensitive Blisters](https://wenchangyue.github.io/usmle-reasoning-lab/ep/porphyria-cutanea-tarda-urod/)
 - [Primary Carnitine Deficiency: The OCTN2 Transporter Defect (SLC22A5)](https://wenchangyue.github.io/usmle-reasoning-lab/ep/carnitine-deficiency/)
+- [Quad Screen: Low AFP, Low Estriol, High hCG — Why It's Down Syndrome, Not Twins](https://wenchangyue.github.io/usmle-reasoning-lab/ep/quad-screen-trisomy-21/)
 - [Succinate Dehydrogenase (SDH): Vmax, Km & Competitive Inhibition](https://wenchangyue.github.io/usmle-reasoning-lab/ep/sdh-malate-kinetics/)
 - [Tetrahydrobiopterin (BH4) Deficiency: Why Serotonin Falls](https://wenchangyue.github.io/usmle-reasoning-lab/ep/tetrahydrobiopterin-deficiency-serotonin/)
 - [USMLE best-next-step reasoning](https://wenchangyue.github.io/usmle-reasoning-lab/ep/exam-strategy-principles/)
