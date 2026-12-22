@@ -16,6 +16,7 @@ Updated: 2026-12-22
 - [Companion site home](https://wenchangyue.github.io/usmle-reasoning-lab/)
 - [Cyanide Poisoning: Why Hydroxocobalamin Works](https://wenchangyue.github.io/usmle-reasoning-lab/ep/cyanide-poisoning-hydroxocobalamin/)
 - [D- vs L-glucose transport mechanism](https://wenchangyue.github.io/usmle-reasoning-lab/ep/glucose-transport-mechanism/)
+- [Extranuclear DNA and MERRF: Which Parent Passes It On?](https://wenchangyue.github.io/usmle-reasoning-lab/ep/mitochondrial-inheritance-merrf/)
 - [Familial Hypocalciuric Hypercalcemia (FHH): Why the Urine Calcium Decides](https://wenchangyue.github.io/usmle-reasoning-lab/ep/familial-hypocalciuric-hypercalcemia/)
 - [G Protein-Coupled Receptors: Gs, Gi, Gq and the IP3 / DAG Pathway](https://wenchangyue.github.io/usmle-reasoning-lab/ep/gpcr-signaling/)
 - [G6PD Deficiency: What Is NADPH For?](https://wenchangyue.github.io/usmle-reasoning-lab/ep/g6pd-deficiency/)
