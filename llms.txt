@@ -6,7 +6,7 @@ Site: https://wenchangyue.github.io/usmle-reasoning-lab/
 YouTube: https://www.youtube.com/@USMLEReasoningLab
 Author: Wenchang Yue, MD, PhD
 Language: English
-Updated: 2026-12-26
+Updated: 2026-12-27
 ## Companion pages
 
 <!-- AUTO-COMPANION-PAGES:START -->
@@ -21,6 +21,7 @@ Updated: 2026-12-26
 - [G Protein-Coupled Receptors: Gs, Gi, Gq and the IP3 / DAG Pathway](https://wenchangyue.github.io/usmle-reasoning-lab/ep/gpcr-signaling/)
 - [G6PD Deficiency: What Is NADPH For?](https://wenchangyue.github.io/usmle-reasoning-lab/ep/g6pd-deficiency/)
 - [Hereditary fructose intolerance and aldolase B](https://wenchangyue.github.io/usmle-reasoning-lab/ep/hereditary-fructose-intolerance/)
+- [Huntington Disease and Anticipation: Why It Starts Younger in Each Generation](https://wenchangyue.github.io/usmle-reasoning-lab/ep/huntington-anticipation/)
 - [Metabolic Acidosis: How Kidneys Use Glutamine](https://wenchangyue.github.io/usmle-reasoning-lab/ep/renal-ammoniagenesis-glutamine/)
 - [NBME Scores Stuck? An Evidence-Based USMLE Study Method for International Medical Graduates](https://wenchangyue.github.io/usmle-reasoning-lab/ep/img-usmle-study-method/)
 - [Porphyria Cutanea Tarda: UROD, Porphyrins & Photosensitive Blisters](https://wenchangyue.github.io/usmle-reasoning-lab/ep/porphyria-cutanea-tarda-urod/)
