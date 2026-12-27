@@ -26,7 +26,11 @@ sources:
 
 ## Transcript
 
-<!-- Paste the human-reviewed transcript here (same text as the uploaded YouTube
-     caption track). This is the main body an AI engine reads and quotes. -->
+<!-- Filled by scripts/fill_companion_transcript.mjs in the production project, from the final
+     narration. This is the main body an AI engine reads and quotes. -->
+
+<!-- AUTO-TRANSCRIPT:START -->
 
 Full lesson transcript goes here...
+
+<!-- AUTO-TRANSCRIPT:END -->
