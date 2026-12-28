@@ -25,6 +25,7 @@ Updated: 2026-12-28
 - [Metabolic Acidosis: How Kidneys Use Glutamine](https://wenchangyue.github.io/usmle-reasoning-lab/ep/renal-ammoniagenesis-glutamine/)
 - [NBME Scores Stuck? An Evidence-Based USMLE Study Method for International Medical Graduates](https://wenchangyue.github.io/usmle-reasoning-lab/ep/img-usmle-study-method/)
 - [Nondisjunction and Trisomy 21: Meiosis I or Meiosis II? Why Always Chromosome 21?](https://wenchangyue.github.io/usmle-reasoning-lab/ep/nondisjunction-trisomy-21/)
+- [PKU and Phenylalanine Hydroxylase: How to Read and Remember Enzyme Names](https://wenchangyue.github.io/usmle-reasoning-lab/ep/pku-phenylalanine-hydroxylase/)
 - [Porphyria Cutanea Tarda: UROD, Porphyrins & Photosensitive Blisters](https://wenchangyue.github.io/usmle-reasoning-lab/ep/porphyria-cutanea-tarda-urod/)
 - [Primary Carnitine Deficiency: The OCTN2 Transporter Defect (SLC22A5)](https://wenchangyue.github.io/usmle-reasoning-lab/ep/carnitine-deficiency/)
 - [Quad Screen: Low AFP, Low Estriol, High hCG — Why It's Down Syndrome, Not Twins](https://wenchangyue.github.io/usmle-reasoning-lab/ep/quad-screen-trisomy-21/)
