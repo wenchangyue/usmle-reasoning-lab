@@ -6,7 +6,7 @@ Site: https://wenchangyue.github.io/usmle-reasoning-lab/
 YouTube: https://www.youtube.com/@USMLEReasoningLab
 Author: Wenchang Yue, MD, PhD
 Language: English
-Updated: 2026-12-31
+Updated: 2027-01-01
 ## Companion pages
 
 <!-- AUTO-COMPANION-PAGES:START -->
@@ -43,6 +43,7 @@ Updated: 2026-12-31
 - [Why Does a CAR T Patient Keep Getting Infections? CD19, B-Cell Aplasia and Hypogammaglobulinemia](https://wenchangyue.github.io/usmle-reasoning-lab/ep/car-t-cd19-b-cell-aplasia/)
 - [Why Does EBV Grow After a Transplant? Cytotoxic T Cells, ATG and PTLD](https://wenchangyue.github.io/usmle-reasoning-lab/ep/ebv-t-cell-control-ptld/)
 - [Why Does PD-1 Blockade Work Here? Mismatch Repair, Neoantigens and MHC Class I](https://wenchangyue.github.io/usmle-reasoning-lab/ep/mmr-deficiency-checkpoint-neoantigen/)
+- [Wobble vs Degeneracy: How One tRNA Reads Two Codons](https://wenchangyue.github.io/usmle-reasoning-lab/ep/wobble-one-trna-two-codons/)
 <!-- AUTO-COMPANION-PAGES:END -->
 
 Episode pages are finalized as soon as a private YouTube upload returns its stable video ID. Rights, medical-QA, and caption checks must pass before upload; public visibility remains a separate owner action. No commercial question-bank or recall content is reproduced.
