@@ -6,12 +6,13 @@ Site: https://wenchangyue.github.io/usmle-reasoning-lab/
 YouTube: https://www.youtube.com/@USMLEReasoningLab
 Author: Wenchang Yue, MD, PhD
 Language: English
-Updated: 2027-01-01
+Updated: 2027-01-02
 ## Companion pages
 
 <!-- AUTO-COMPANION-PAGES:START -->
 - [Alcoholic Hypoglycemia: Why Alcohol Suppresses Gluconeogenesis](https://wenchangyue.github.io/usmle-reasoning-lab/ep/alcoholic-hypoglycemia/)
 - [Anterior mediastinal mass and tumor markers](https://wenchangyue.github.io/usmle-reasoning-lab/ep/anterior-mediastinal-germ-cell/)
+- [Barr Body and DNA Methylation: Turned Off Does Not Mean Broken](https://wenchangyue.github.io/usmle-reasoning-lab/ep/barr-body-x-inactivation/)
 - [Collagen Synthesis: Which Step Is Extracellular? (Ehlers-Danlos)](https://wenchangyue.github.io/usmle-reasoning-lab/ep/collagen-extracellular-processing/)
 - [Companion site home](https://wenchangyue.github.io/usmle-reasoning-lab/)
 - [Cyanide Poisoning: Why Hydroxocobalamin Works](https://wenchangyue.github.io/usmle-reasoning-lab/ep/cyanide-poisoning-hydroxocobalamin/)
